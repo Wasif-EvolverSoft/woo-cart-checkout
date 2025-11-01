@@ -1,4 +1,10 @@
-  <aside class="dc:w-full dc:bg-white dc:p-6 dc:rounded-lg dc:shadow-sm dc:flex dc:flex-col dc:gap-4 dc:lg:w-[20%] dc:h-fit">
+ <?php
+ 
+ 
+ ?>
+ 
+ 
+ <aside class="dc:w-full dc:bg-white dc:p-6 dc:rounded-lg dc:shadow-sm dc:flex dc:flex-col dc:gap-4 dc:lg:w-[20%] dc:h-fit">
       <h2 class="dc:text-lg dc:font-semibold dc:text-[#1E1E1E]">Resumen del carrito</h2>
 
       <div class="dc:flex dc:items-center dc:justify-between dc:text-sm">

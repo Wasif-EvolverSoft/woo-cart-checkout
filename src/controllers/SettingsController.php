@@ -1,8 +1,8 @@
 <?php
 
-namespace WooCartCheckout\Controllers;
+namespace WooCartCheckout\controllers;
 
-use WooCartCheckout\Core\Helper;
+use WooCartCheckout\core\Helper;
 use WC_Settings_Page;
 use WC_Admin_Settings;
 
@@ -72,12 +72,34 @@ class SettingsController extends WC_Settings_Page
                 'desc_tip'    => true,
             ],
 
+            // ✅ Shipit API Token (new)
+            [
+                'title'       => __('Shipit API Token', 'woo-cart-checkout'),
+                'id'          => 'shipit_token',
+                'type'        => 'password',
+                'default'     => '',
+                'placeholder' => __('Enter your Shipit Bearer Token', 'woo-cart-checkout'),
+                'desc'        => __('Get this token from your <a href="https://app.shipit.cl/" target="_blank">Shipit.cl dashboard</a> under Integraciones → API Keys.', 'woo-cart-checkout'),
+                'desc_tip'    => true,
+            ],
+
+            [
+                'title'       => __('Shipit Account Email', 'woo-cart-checkout'),
+                'id'          => 'shipit_email',
+                'type'        => 'email',
+                'default'     => '',
+                'placeholder' => __('Enter your Shipit account email', 'woo-cart-checkout'),
+                'desc'        => __('Email linked to your Shipit account (required for API authentication).', 'woo-cart-checkout'),
+                'desc_tip'    => true,
+            ],
+
             [
                 'type' => 'sectionend',
                 'id'   => 'woo_cart_checkout_settings_title',
             ],
         ];
     }
+
 
     /**
      * Save the settings

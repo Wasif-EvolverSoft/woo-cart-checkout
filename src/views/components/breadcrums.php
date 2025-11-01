@@ -7,3 +7,7 @@
         <?php echo esc_html($label); ?>
     </span>
 </div>
+
+<div class="dc:my-2">
+    <?php wc_print_notices(); ?>
+</div>

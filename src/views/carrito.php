@@ -110,7 +110,7 @@ $cart = WC()->cart;
             </div>
         </div>
 
-        <?php Helper::render_summary($cart, $step); ?>
+        <?= Helper::render_summary($cart, $step); ?>
     </div>
 </main>
 <script>

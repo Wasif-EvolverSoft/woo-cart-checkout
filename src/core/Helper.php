@@ -2,6 +2,8 @@
 
 namespace WooCartCheckout\core;
 
+use WooCartCheckout\services\ShipitService;
+
 class Helper
 {
     /**
@@ -122,5 +124,18 @@ class Helper
         }
         ob_start();
         echo self::view('components/summary', ['cart' => $cart, 'page' => $step]);
+    }
+
+    public static function render_checkout_form()
+    {
+        ob_start();
+        echo self::view('components/checkout_form');
+    }
+
+    public static function render_communes($commune_for)
+    {
+        $communes = ShipitService::get_shipit_communes();
+
+        echo self::view('components/communas', compact('communes', 'commune_for'));
     }
 }

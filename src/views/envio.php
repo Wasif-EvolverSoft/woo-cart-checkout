@@ -67,10 +67,7 @@ $cart = WC()->cart;
                                 <label class="dc:mb-2" for="blue_city">Ciudad*</label>
                                 <input type="text" id="blue_city" name="blue_city" class="dc:w-full dc:bg-white dc:p-2 dc:mb-4 dc:rounded-lg">
                             </div>
-                            <div class="dc:w-full dc:flex dc:flex-col">
-                                <label class="dc:mb-2" for="blue_comuna">Comunas*</label>
-                                <input type="text" id="blue_comuna" name="blue_comuna" class="dc:w-full dc:bg-white dc:p-2 dc:mb-4 dc:rounded-lg">
-                            </div>
+                            <?= Helper::render_communes('blue'); ?>
                             <div class="dc:w-full dc:flex dc:flex-col">
                                 <label class="dc:mb-2" for="blue_address">Dirección de la calle*</label>
                                 <input type="text" id="blue_address" name="blue_address" class="dc:w-full dc:bg-white dc:p-2 dc:mb-4 dc:rounded-lg" placeholder="Nombre de la casa y nombre de la calle">
@@ -109,10 +106,8 @@ $cart = WC()->cart;
                                 <label class="dc:mb-2" for="starken_city">Ciudad*</label>
                                 <input type="text" id="starken_city" name="starken_city" class="dc:w-full dc:bg-white dc:p-2 dc:mb-4 dc:rounded-lg">
                             </div>
-                            <div class="dc:w-full dc:flex dc:flex-col">
-                                <label class="dc:mb-2" for="starken_comuna">Comunas*</label>
-                                <input type="text" id="starken_comuna" name="starken_comuna" class="dc:w-full dc:bg-white dc:p-2 dc:mb-4 dc:rounded-lg">
-                            </div>
+                            <?= Helper::render_communes('starken'); ?>
+
                             <div class="dc:w-full dc:flex dc:flex-col">
                                 <label class="dc:mb-2" for="starken_address">Dirección de la calle*</label>
                                 <input type="text" id="starken_address" name="starken_address" class="dc:w-full dc:bg-white dc:p-2 dc:mb-4 dc:rounded-lg" placeholder="Nombre de la casa y nombre de la calle">
